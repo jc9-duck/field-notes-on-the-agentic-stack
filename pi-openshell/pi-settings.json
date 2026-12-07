@@ -1,0 +1,13 @@
+{
+  "theme": "dark",
+  "defaultTools": ["+codemode"],
+  "defaultThinkingLevel": "medium",
+  "retry": {
+    "enabled": true,
+    "maxRetries": 6,
+    "baseDelayMs": 3000
+  },
+  "defaultProvider": "router",
+  "defaultModel": "auto",
+  "sessionDir": "/workspace/.pi/sessions"
+}
