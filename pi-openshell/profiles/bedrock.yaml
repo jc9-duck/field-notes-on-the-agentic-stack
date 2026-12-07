@@ -1,0 +1,28 @@
+id: bedrock
+display_name: Amazon Bedrock
+description: Bedrock runtime via long-term API key (bearer token)
+category: inference
+inference_capable: true
+
+credentials:
+  - name: api_key
+    description: Bedrock long-term API key
+    env_vars:
+      - AWS_BEARER_TOKEN_BEDROCK
+    required: true
+    auth_style: bearer
+    header_name: authorization
+
+discovery:
+  credentials:
+    - api_key
+
+endpoints:
+  - host: bedrock-runtime.us-east-1.amazonaws.com
+    port: 443
+    protocol: rest
+    access: read-write
+    enforcement: enforce
+
+binaries:
+  - /usr/local/bin/node

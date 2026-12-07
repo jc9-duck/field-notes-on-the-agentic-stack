@@ -1,0 +1,18 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "amazon-bedrock": {
+      "models": [
+        {
+          "id": "global.amazon.ergo-1.0",
+          "name": "Amazon Ergo 1.0",
+          "reasoning": true,
+          "input": ["text"],
+          "cost": { "input": 1.0, "output": 3.0, "cacheRead": 0.03, "cacheWrite": 1.25 },
+          "contextWindow": 1000000,
+          "maxTokens": 131072
+        }
+      ]
+    }
+  }
+}

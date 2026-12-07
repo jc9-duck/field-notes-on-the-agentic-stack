@@ -1,0 +1,28 @@
+id: nvidia
+display_name: NVIDIA NIM
+description: NVIDIA inference (integrate.api.nvidia.com)
+category: inference
+inference_capable: true
+
+credentials:
+  - name: api_key
+    description: NVIDIA API key (nvapi-...)
+    env_vars:
+      - NVIDIA_API_KEY
+    required: true
+    auth_style: bearer
+    header_name: authorization
+
+discovery:
+  credentials:
+    - api_key
+
+endpoints:
+  - host: integrate.api.nvidia.com
+    port: 443
+    protocol: rest
+    access: read-write
+    enforcement: enforce
+
+binaries:
+  - /usr/local/bin/node
